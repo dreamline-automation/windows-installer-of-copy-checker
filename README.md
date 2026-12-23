@@ -1,0 +1,1 @@
+# windows-installer-of-copy-checker
